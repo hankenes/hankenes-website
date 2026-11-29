@@ -38,7 +38,7 @@ export default function CorporateEntrepreneurshipPage() {
             <div className="corporate-entrepreneurship__event-details">
               <p>10 MARCH 2027</p>
               <p>HANKEN SCHOOL OF ECONOMICS</p>
-              <p>17:00–20:00</p>
+              <p>15:00–18:00</p>
             </div>
 
             <section className="corporate-entrepreneurship__intro">
