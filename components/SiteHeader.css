@@ -7,7 +7,7 @@
   box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 48px;
+  gap: 40px;
   background: rgb(15, 14, 14);
 }
 
@@ -37,20 +37,27 @@
 
 .site-header-v2__nav {
   flex: 1;
+  min-width: 0;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-left: 80px;
+  gap: 32px;
+  padding-left: 0;
 }
 
 .site-header-v2__nav-link {
   font-size: 31px;
-  line-height: 27.9px;
+  line-height: 1.1;
   letter-spacing: -0.93px;
   text-transform: uppercase;
   color: #fff;
   font-weight: 500;
   text-align: center;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .site-header-v2__nav-link--two-line {
@@ -58,14 +65,50 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  white-space: normal;
+  flex-shrink: 1;
+}
+
+.site-header-v2__nav-link--two-line span {
   white-space: nowrap;
 }
+
 .site-header-v2__nav-link--assembly {
   font-size: 36px;
   line-height: 32px;
   letter-spacing: -1.4px;
   font-weight: 600;
 }
+
+/* Tablet and smaller desktop screens */
+
+@media (max-width: 1200px) and (min-width: 769px) {
+  .site-header-v2 {
+    padding: 24px 32px;
+    gap: 20px;
+  }
+
+  .site-header-v2__logo {
+    width: 110px;
+  }
+
+  .site-header-v2__nav {
+    gap: 16px;
+  }
+
+  .site-header-v2__nav-link {
+    font-size: 22px;
+    line-height: 24px;
+    letter-spacing: -0.6px;
+  }
+
+  .site-header-v2__nav-link--assembly {
+    font-size: 26px;
+    line-height: 26px;
+  }
+}
+
+/* Mobile */
 
 @media (max-width: 768px) {
   .site-header-v2 {
@@ -84,6 +127,7 @@
     padding-left: 0;
     gap: 28px;
     width: 100%;
+    max-width: none;
     align-items: center;
   }
 
@@ -91,6 +135,11 @@
     font-size: 28px;
     line-height: 28px;
     text-align: center;
+    white-space: normal;
+  }
+
+  .site-header-v2__nav-link--two-line span {
+    white-space: nowrap;
   }
 
   .site-header-v2__nav-link--assembly {
@@ -108,107 +157,5 @@
   .site-header-v2__nav-link--assembly {
     font-size: 16px;
     line-height: 14px;
-  }
-}
-
-/* Assembly navigation dropdown */
-
-.site-header-v2__dropdown {
-  position: relative;
-}
-
-.site-header-v2__dropdown summary {
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.site-header-v2__dropdown summary::-webkit-details-marker {
-  display: none;
-}
-
-/* Dropdown arrow */
-
-.site-header-v2__dropdown summary::after {
-  content: "";
-  width: 11px;
-  height: 11px;
-  border-right: 2px solid #fff;
-  border-bottom: 2px solid #fff;
-  transform: rotate(45deg);
-  margin-left: 4px;
-  margin-top: -6px;
-  transition: transform 0.2s ease, margin 0.2s ease;
-  flex-shrink: 0;
-}
-
-.site-header-v2__dropdown[open] summary::after {
-  transform: rotate(225deg);
-  margin-top: 6px;
-}
-
-/* Dropdown panel */
-
-.site-header-v2__dropdown-menu {
-  position: absolute;
-  top: calc(100% + 18px);
-  left: 50%;
-  transform: translateX(-50%);
-  min-width: 220px;
-  padding: 7px;
-  background: rgb(32, 31, 31);
-  border: none;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  z-index: 100;
-}
-
-.site-header-v2__dropdown-menu a {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  padding: 14px 22px;
-  color: #fff;
-  font-size: 17px;
-  letter-spacing: 0;
-  text-decoration: none;
-  white-space: nowrap;
-  border-radius: 8px;
-  transition: background 0.2s ease;
-}
-
-.site-header-v2__dropdown-menu a:hover,
-.site-header-v2__dropdown-menu a:focus-visible {
-  background: rgb(56, 55, 55);
-}
-
-/* Remove mouse-click outline */
-
-.site-header-v2__dropdown summary:focus,
-.site-header-v2__dropdown summary:focus-visible {
-  outline: none;
-  text-decoration: none;
-}
-
-/* Mobile dropdown */
-
-@media (max-width: 768px) {
-  .site-header-v2__dropdown {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .site-header-v2__dropdown-menu {
-    position: static;
-    transform: none;
-    margin-top: 12px;
-    min-width: 200px;
-    text-align: center;
   }
 }

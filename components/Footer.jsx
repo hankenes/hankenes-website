@@ -45,7 +45,7 @@ export default function Footer({ transparent = false }) {
             </a>
 
             <p className="site-footer__email site-footer__email--muted">
-              FIRSTNAME.LASTNAME @ HANKENES.ORG
+              Firstname.Lastname@hankenes.org
             </p>
           </div>
 

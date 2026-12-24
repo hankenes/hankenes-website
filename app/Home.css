@@ -83,7 +83,7 @@
   line-height: 1.6;
   letter-spacing: normal;
   text-transform: none;
-  color: var(--dim);
+  color: #FFFFFF;
 }
 
 .home-about__body:first-of-type {
