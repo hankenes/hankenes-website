@@ -3,6 +3,11 @@ import Reveal from '../../components/Reveal';
 import GradientBand from '../../components/GradientBand';
 import SiteHeader from '../../components/SiteHeader';
 import TestimonialsCarousel from '../../components/TestimonialsCarousel';
+import {
+  RiWhatsappLine,
+  RiInstagramLine,
+  RiLinkedinBoxLine,
+} from '@remixicon/react';
 import './GetInvolved.css';
 
 const WHATSAPP_URL = 'https://chat.whatsapp.com/L18UQlZz8SxGjlIcU5t7al';
@@ -10,37 +15,6 @@ const INSTAGRAM_URL = 'https://www.instagram.com/hanken.es/';
 const LINKEDIN_URL = 'https://fi.linkedin.com/company/hankenes';
 
 export const metadata = { title: 'Get involved - HankenES' };
-
-function WhatsappIcon({ size = 56 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="9.5" />
-      <path d="M9 8.5c0 3 2.5 5.5 5.5 5.5 0.4 0 0.8-0.4 0.8-0.8 0-0.3-0.2-0.5-0.5-0.6l-1.3-0.4c-0.3-0.1-0.5 0-0.7 0.2l-0.4 0.5c-1-0.5-1.8-1.3-2.3-2.3l0.5-0.4c0.2-0.2 0.3-0.4 0.2-0.7l-0.4-1.3c-0.1-0.3-0.3-0.5-0.6-0.5-0.4 0-0.8 0.4-0.8 0.8z" />
-    </svg>
-  );
-}
-
-function InstagramIcon({ size = 56 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none" />
-    </svg>
-  );
-}
-
-function LinkedinIcon({ size = 56 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="3" y="3" width="18" height="18" rx="3" />
-      <line x1="8" y1="11" x2="8" y2="17" />
-      <circle cx="8" cy="7.5" r="0.8" fill="currentColor" stroke="none" />
-      <path d="M12 17v-4a2.5 2.5 0 0 1 5 0v4" />
-      <line x1="12" y1="11" x2="12" y2="17" />
-    </svg>
-  );
-}
 
 export default function GetInvolvedPage() {
   return (
@@ -71,9 +45,15 @@ export default function GetInvolvedPage() {
             </div>
 
             <div className="get-involved__socials-row">
-              <a className="get-involved__social-link hover-grow" href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="Join WhatsApp community"><WhatsappIcon size={72} /></a>
-              <a className="get-involved__social-link hover-grow" href={INSTAGRAM_URL} target="_blank" rel="noreferrer" aria-label="Instagram"><InstagramIcon size={72} /></a>
-              <a className="get-involved__social-link hover-grow" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedinIcon size={72} /></a>
+              <a className="get-involved__social-link hover-grow" href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="Join WhatsApp community">
+                <RiWhatsappLine size={72} aria-hidden="true" />
+              </a>
+              <a className="get-involved__social-link hover-grow" href={INSTAGRAM_URL} target="_blank" rel="noreferrer" aria-label="Instagram">
+                <RiInstagramLine size={72} aria-hidden="true" />
+              </a>
+              <a className="get-involved__social-link hover-grow" href={LINKEDIN_URL} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <RiLinkedinBoxLine size={72} aria-hidden="true" />
+              </a>
             </div>
           </Reveal>
 
