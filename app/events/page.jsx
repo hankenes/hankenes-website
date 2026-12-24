@@ -14,8 +14,7 @@ const PAST_EVENTS = [
     id: 'assembly2026',
     title: 'ASSEMBLY 2026',
     year: '2026',
-    link: '/assembly-2026',
-    body: `On 23 September 2026, Hanken Entrepreneurship Society hosted its annual flagship event, Assembly 2026, at Hanken School of Economics. Under the theme Beyond the Obvious, this year's programme brought together an inspiring lineup of speakers who shared their experiences, challenged perspectives and offered insights from their entrepreneurial journeys.
+    body: `Under the theme Beyond the Obvious, Assembly 2026 explored what it takes to break away from conventional expectations, identify overlooked problems worth solving and recognise opportunities for new ventures. The discussions also examined the realities of startup financing, from understanding what investors look for to determining what makes a business worth backing. Together, these conversations challenged participants to rethink established assumptions about entrepreneurship and venture creation.
 
 A big thank you to our speakers, partners and everyone who made Assembly 2026 possible!`,
     hero: '/assets/images/assembly2026-photo-1.jpg',
